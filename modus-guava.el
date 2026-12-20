@@ -3,6 +3,7 @@
 ;; Copyright (C) 2025-2026
 
 ;; Author: Geralld Borbón <geralldborbon@gmail.com>
+;; Maintainer: Geralld Borbón <geralldborbon@gmail.com>
 ;; Created: Dec 17, 2026
 ;; Version: 0.1.0
 ;; Keywords: themes, faces, color

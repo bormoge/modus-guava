@@ -40,7 +40,7 @@ This package aims to port guava-themes to the modus-themes framework developed b
 Although while I do try to be accurate when porting the themes, there *will* be differences between the original and modus themes. Just keep that in mind.
 
 ## Installation
-You can install **modus-guava** from [MELPA](https://snapshots.melpa.org/#/getting-started) using **one** of the following methods: 
+You can install **modus-guava** using **one** of the following methods: 
 
 <details>
 <summary><b>use-package</b></summary>
