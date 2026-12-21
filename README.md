@@ -21,6 +21,7 @@ A pack of Emacs themes inspired by guavas (and other plants).
 <ul>
 <li><a href="#introduction">Introduction</a></li>
 <li><a href="#installation">Installation</a></li>
+<li><a href="#testing">Testing</a></li>
 <li><a href="#screenshots">Screenshots</a></li>
 <li><a href="#contributions">Contributions</a></li>
 <li><a href="#image-attributions">Image Attributions</a></li>
@@ -62,6 +63,14 @@ You can install **modus-guava** using **one** of the following methods:
 ```
 
 </details>
+
+## Testing
+To test **modus-guava** use the following commands in your Linux terminal:
+
+```shell
+cd /path/to/modus-guava/tests
+emacs --batch -l modus-guava-tests.el
+```
 
 ## Screenshots
 TBC
